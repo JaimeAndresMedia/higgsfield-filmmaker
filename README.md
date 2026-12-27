@@ -2,7 +2,7 @@
 
 A free Claude skill for making AI video with Higgsfield: short films, promos, ads, reels and one-shots. It is based on the methods taught in Higgsfield AI's 6-hour filmmaking workshop.
 
-It plans the scene, builds consistent characters and locations, writes the prompts, quotes the credits before spending them, and works out why a take failed.
+It plans the scene, builds consistent characters and locations, writes the prompts, quotes the credits before spending them, and works out why a take failed. Found a problem or a better technique? Open an issue.
 
 ## Install
 
